@@ -10,14 +10,21 @@ Este repositório reúne documentação técnica, procedimentos de atendimento, 
 
 Tenho formação técnica em Informática e Administração, experiência com atendimento ao usuário e utilização operacional de sistemas ERP, incluindo Gdoor, Velo e Digisat. Minha trajetória também inclui atividades de supervisão e organização de equipes no IBGE e experiências nos setores de informática, mineração e varejo.
 
-Atualmente curso Tecnologia em Gestão Pública Municipal e direciono meus estudos para suporte técnico, diagnóstico de problemas, sistemas operacionais e redes.
+Atualmente curso Tecnologia da Informação (UFMS), Sistemas de Informação (UniFatecie) e Gestão Pública (Unioeste), e direciono meus estudos para suporte técnico, diagnóstico de problemas, sistemas operacionais, redes e desenvolvimento de sistemas.
 
 ## Formação acadêmica
 
 - **Técnico em Informática.**
 - **Técnico em Administração.**
 - **Bacharelado em Tecnologia da Informação** — Universidade Federal de Mato Grosso do Sul (UFMS), em andamento (2024–2028).
+- **Sistemas de Informação** — UniFatecie, em andamento.
+- **Gestão Pública** — Unioeste (EaD), em andamento.
 - **Licenciatura em Química** — curso iniciado em 2018 e não concluído; não apresentada como graduação concluída.
+
+## Projeto em destaque
+
+### [Campeonatos Municipais de Ouricuri](https://campeonatos-municipais-ouricuri.vercel.app/)
+Portal oficial dos campeonatos municipais de Ouricuri-PE, no ar com dados reais: jogos, classificação, artilharia, súmula digital, ouvidoria com protocolo e documentos oficiais. Construído com Next.js, TypeScript, Supabase e Vercel.
 
 ## Experiência profissional
 
