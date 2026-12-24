@@ -1,0 +1,36 @@
+2026-12-01T02:14:00 srv-lab sshd[7851]: Failed password for suporte from 203.0.113.45 port 54209 ssh2
+2026-12-01T02:14:02 srv-lab sshd[2486]: Failed password for suporte from 203.0.113.45 port 47886 ssh2
+2026-12-01T02:14:08 srv-lab sshd[1968]: Failed password for suporte from 203.0.113.45 port 53910 ssh2
+2026-12-01T02:14:14 srv-lab sshd[4657]: Failed password for suporte from 203.0.113.45 port 44056 ssh2
+2026-12-01T02:14:20 srv-lab sshd[7499]: Failed password for suporte from 203.0.113.45 port 42027 ssh2
+2026-12-01T02:14:22 srv-lab sshd[1763]: Failed password for suporte from 203.0.113.45 port 47244 ssh2
+2026-12-01T02:14:28 srv-lab sshd[5744]: Failed password for suporte from 203.0.113.45 port 44363 ssh2
+2026-12-01T02:14:33 srv-lab sshd[9858]: Failed password for suporte from 203.0.113.45 port 44726 ssh2
+2026-12-01T02:14:35 srv-lab sshd[6054]: Failed password for suporte from 203.0.113.45 port 58707 ssh2
+2026-12-01T02:14:41 srv-lab sshd[2688]: Failed password for suporte from 203.0.113.45 port 45922 ssh2
+2026-12-01T02:14:47 srv-lab sshd[4078]: Failed password for suporte from 203.0.113.45 port 58717 ssh2
+2026-12-01T02:14:51 srv-lab sshd[9974]: Failed password for suporte from 203.0.113.45 port 43192 ssh2
+2026-12-01T02:14:53 srv-lab sshd[1976]: Failed password for suporte from 203.0.113.45 port 58493 ssh2
+2026-12-01T02:14:59 srv-lab sshd[9133]: Failed password for suporte from 203.0.113.45 port 46748 ssh2
+2026-12-01T02:15:05 srv-lab sshd[6146]: Failed password for suporte from 203.0.113.45 port 54011 ssh2
+2026-12-01T02:15:10 srv-lab sshd[8424]: Failed password for suporte from 203.0.113.45 port 59187 ssh2
+2026-12-01T02:15:14 srv-lab sshd[5070]: Failed password for suporte from 203.0.113.45 port 49822 ssh2
+2026-12-01T02:15:17 srv-lab sshd[2341]: Failed password for suporte from 203.0.113.45 port 47998 ssh2
+2026-12-01T02:15:23 srv-lab sshd[9604]: Failed password for suporte from 203.0.113.45 port 49838 ssh2
+2026-12-01T02:15:28 srv-lab sshd[8353]: Failed password for suporte from 203.0.113.45 port 51255 ssh2
+2026-12-01T02:15:32 srv-lab sshd[2199]: Failed password for suporte from 203.0.113.45 port 59954 ssh2
+2026-12-01T02:15:34 srv-lab sshd[7850]: Failed password for suporte from 203.0.113.45 port 56775 ssh2
+2026-12-01T02:15:37 srv-lab sshd[3490]: Failed password for suporte from 203.0.113.45 port 51208 ssh2
+2026-12-01T02:15:42 srv-lab sshd[1642]: Failed password for suporte from 203.0.113.45 port 53818 ssh2
+2026-12-01T02:15:44 srv-lab sshd[6140]: Accepted password for suporte from 203.0.113.45 port 58287 ssh2
+2026-12-01T03:40:00 srv-lab sshd[6737]: Failed password for invalid user admin from 198.51.100.23 port 51145 ssh2
+2026-12-01T03:40:50 srv-lab sshd[9137]: Failed password for root from 198.51.100.23 port 59476 ssh2
+2026-12-01T03:41:40 srv-lab sshd[8474]: Failed password for invalid user teste from 198.51.100.23 port 59002 ssh2
+2026-12-01T03:42:30 srv-lab sshd[2533]: Failed password for ana from 198.51.100.23 port 42253 ssh2
+2026-12-01T03:43:20 srv-lab sshd[8767]: Failed password for bruno from 198.51.100.23 port 48845 ssh2
+2026-12-01T03:44:10 srv-lab sshd[1994]: Failed password for invalid user backup from 198.51.100.23 port 42129 ssh2
+2026-12-01T08:20:00 srv-lab sshd[7468]: Accepted password for ana from 192.168.0.31 port 44943 ssh2
+2026-12-01T09:03:00 srv-lab sshd[9779]: Accepted password for bruno from 192.168.0.32 port 42373 ssh2
+2026-12-01T10:05:00 srv-lab sshd[4517]: Failed password for bruno from 192.168.0.32 port 56627 ssh2
+2026-12-01T10:05:12 srv-lab sshd[2408]: Accepted password for bruno from 192.168.0.32 port 41228 ssh2
+2026-12-01T14:06:00 srv-lab sshd[1950]: Accepted password for ana from 192.168.0.31 port 51982 ssh2

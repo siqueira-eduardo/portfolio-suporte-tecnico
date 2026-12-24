@@ -14,13 +14,13 @@ Sistema de gerenciamento de competição esportiva. O README do projeto descreve
 
 **Repositório:** https://github.com/siqueira-eduardo/Calculadora-
 
-Projeto de prática de programação. A documentação será ampliada conforme as funcionalidades e tecnologias forem revisadas.
+Projeto de estudo em Java, com 8 operações, histórico, versão de terminal e versão com janela (Swing). Os testes JUnit rodam no GitHub Actions a cada envio.
 
 ## Agenda
 
 **Repositório:** https://github.com/siqueira-eduardo/Agenda
 
-Projeto experimental criado com Google AI Studio. A descrição técnica será detalhada após revisão do código e confirmação das tecnologias utilizadas.
+Projeto experimental criado com Google AI Studio, em React e TypeScript. Reúne tarefas, metas e um assistente de IA (Gemini), com login Google e integração com Google Sheets.
 
 ## Experiência com sistemas ERP
 

@@ -4,7 +4,13 @@
 
 Este repositório reúne documentação técnica, procedimentos de atendimento, estudos e projetos relacionados a suporte ao usuário e tecnologia da informação.
 
-**LinkedIn:** [Eduardo Silva de Siqueira](https://br.linkedin.com/in/eduardo-silva-de-siqueira-b7a44627a)
+**Site:** [siqueira-eduardo.github.io](https://siqueira-eduardo.github.io/) · **LinkedIn:** [Eduardo Silva de Siqueira](https://br.linkedin.com/in/eduardo-silva-de-siqueira-b7a44627a)
+
+## Comece por aqui
+
+- [Cenários de diagnóstico](./cenarios/): três problemas comuns resolvidos passo a passo, com comandos, causa e validação.
+- [Laboratório de logs](./laboratorio-logs/): identificação de um ataque de senha e registro do incidente, no estilo de um SOC Nível 1.
+- [Roteiros de atendimento](./procedimentos/): internet, impressora, instalação de programas e contato com o usuário.
 
 ## Perfil profissional
 
@@ -28,6 +34,7 @@ Portal oficial dos campeonatos municipais de Ouricuri-PE, no ar com dados reais:
 
 ## Experiência profissional
 
+- **Vita Sertão — Técnico de Help Desk:** atendimento presencial e remoto em 10 cidades do Sertão do Araripe (PE).
 - **IBGE — Agente Censitário Supervisor (Censo 2022):** acompanhamento das atividades de campo, organização de rotinas, orientação e suporte às equipes.
 - **JRM Informática:** experiência profissional no segmento de informática.
 - **Fagundes Mineração:** experiência profissional no setor de mineração.
@@ -44,7 +51,7 @@ As descrições serão detalhadas à medida que funções, períodos e atividade
 - Rotinas administrativas e acompanhamento de equipes.
 - Estudos em hardware, redes e sistemas operacionais.
 
-> As páginas de procedimentos deste repositório são materiais de estudo e referência. Elas não devem ser interpretadas como comprovação de experiência prática em todas as atividades descritas.
+> As páginas de procedimentos, cenários e laboratório deste repositório são materiais de estudo e referência. Elas não devem ser interpretadas como comprovação de experiência prática em todas as atividades descritas.
 
 ## Estrutura
 
@@ -52,13 +59,16 @@ As descrições serão detalhadas à medida que funções, períodos e atividade
 |---|---|
 | [atendimento](./atendimento/) | Abertura, registro e acompanhamento de chamados |
 | [procedimentos](./procedimentos/) | Roteiros de diagnóstico e suporte |
+| [cenarios](./cenarios/) | Problemas comuns resolvidos passo a passo (estudo) |
+| [laboratorio-logs](./laboratorio-logs/) | Análise de log de SSH com Python (dados fictícios) |
 | [estudos](./estudos/) | Fundamentos de hardware, redes e sistemas operacionais |
 | [projetos](./projetos/) | Projetos desenvolvidos e aprendizados |
 
 ## Projetos relacionados
 
 - [Atlético Champions](https://github.com/siqueira-eduardo/atletico-champions) — sistema de gerenciamento de competição esportiva.
-- [Calculadora](https://github.com/siqueira-eduardo/Calculadora-) — projeto de prática de programação.
+- [Treinador de Xadrez](https://github.com/siqueira-eduardo/Treinador-de-xadrez-) — app web com Stockfish no navegador e progresso sincronizado.
+- [Calculadora](https://github.com/siqueira-eduardo/Calculadora-) — calculadora em Java, no terminal e em janela, com testes automáticos.
 - [Agenda](https://github.com/siqueira-eduardo/Agenda) — projeto experimental criado com Google AI Studio.
 
 ## Cursos, certificados e qualificações
