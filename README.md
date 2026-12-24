@@ -34,11 +34,11 @@ Portal oficial dos campeonatos municipais de Ouricuri-PE, no ar com dados reais:
 
 ## Experiência profissional
 
-- **Vita Sertão — Técnico de Help Desk:** atendimento presencial e remoto em 10 cidades do Sertão do Araripe (PE).
+- **Vita Sertão — Técnico de Help Desk, desde outubro de 2026:** atendimento presencial e remoto em 10 cidades do Sertão do Araripe (PE).
 - **IBGE — Agente Censitário Supervisor (Censo 2022):** acompanhamento das atividades de campo, organização de rotinas, orientação e suporte às equipes.
 - **JRM Informática:** experiência profissional no segmento de informática.
 - **Fagundes Mineração:** experiência profissional no setor de mineração.
-- **Americanas — Operador de Loja:** atendimento ao cliente, operação de loja e apoio às atividades comerciais.
+- **Americanas — Operador de Loja, de julho de 2025 a janeiro de 2026:** atendimento ao cliente, operação de loja e apoio às atividades comerciais.
 
 As descrições serão detalhadas à medida que funções, períodos e atividades específicas forem revisados.
 

@@ -28,10 +28,11 @@ Contato profissional com Gdoor, Velo e Digisat. A experiência está relacionada
 
 ## Experiência profissional relevante
 
+- **Vita Sertão — Técnico de Help Desk, desde outubro de 2026 (emprego atual):** atendimento presencial e remoto em 10 cidades do Sertão do Araripe (PE).
 - **IBGE — Agente Censitário Supervisor, Censo 2022:** acompanhamento de atividades de campo, organização de rotinas, orientação e suporte às equipes.
 - **JRM Informática:** experiência profissional no segmento de informática.
 - **Fagundes Mineração:** experiência profissional no setor de mineração.
-- **Americanas — Operador de Loja, desde julho de 2026:** atendimento ao cliente, operação de loja e apoio às atividades comerciais.
+- **Americanas — Operador de Loja, de julho de 2025 a janeiro de 2026:** atendimento ao cliente, operação de loja e apoio às atividades comerciais.
 
 As funções e atividades específicas de JRM Informática e Fagundes Mineração serão complementadas após revisão das informações profissionais.
 
